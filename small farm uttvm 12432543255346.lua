@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kridieue1-ctrl/stbb/refs/heads/main/STBBFarm.lua"))()
